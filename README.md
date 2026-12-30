@@ -53,6 +53,7 @@ You need Node.js 20 or newer and a [Supabase](https://supabase.com) project. An 
 git clone https://github.com/francisreubenr-rvu/strings-guitar.git
 cd strings-guitar
 npm install
+npm install next-themes      # the app uses it, but package.json leaves it out
 cp .env.example .env.local     # then fill in your keys
 npm run dev
 ```
